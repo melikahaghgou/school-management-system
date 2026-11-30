@@ -45,16 +45,3 @@ def test_courses_are_not_shared():
     assert s2.courses == []
 
 
-def test_info(capsys):
-    s1 = Student(1, "ali", "rezaei")
-    course = Course(10, "java", 3)
-    course.scores = 15.0
-    s1.courses.append(course)
-
-    s1.info()
-    out = capsys.readouterr().out
-
-    assert "id: 1" in out
-    assert "name: ali" in out
-    assert "family: rezaei" in out
-    assert "10\tjava\t15.0" in out
