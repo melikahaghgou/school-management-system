@@ -1,6 +1,6 @@
 from colorama import Fore, Style
 
-from model import (
+from models import (
     Course,
     Student,
     Teacher,
